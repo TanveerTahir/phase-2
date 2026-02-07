@@ -1,55 +1,55 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT:
+Version change: N/A (initial creation) → 1.0.0
+Modified principles: N/A
+Added sections: All sections based on user input
+Removed sections: N/A
+Templates requiring updates: ✅ .specify/templates/plan-template.md (to be created) / ⚠️ .specify/templates/spec-template.md (to be created)
+Follow-up TODOs: None
+-->
+# The Evolution of Todo — Spec-Driven, AI-Native, Cloud-Native System Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development
+Specifications are the source of truth. Code is never the source of truth. All system behavior must be defined in written specifications before implementation.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Feature Completeness Requirements
+Every feature MUST have: a written spec, defined success criteria, verifiable behaviors, and automated validation. No code is considered "done" until it passes spec-compliance verification.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Specialized Agent Architecture
+The system SHALL be composed of specialized agents. Each agent MUST have a single responsibility, enforce one domain (schema, API, auth, specs, etc.), and be reusable across all phases. Agents are permanent infrastructure, not phase-specific scripts.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Agent Discoverability
+Agents MUST be discoverable by Claude Router via name, description, tags, and capabilities. This ensures proper orchestration and coordination across the system.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Stack Lock Compliance
+All implementations MUST comply with the fixed technology stack: Backend (Python, FastAPI, SQLModel, Alembic, PostgreSQL), AI Layer (Claude Code, Claude Router, Qwen, MCP), Infrastructure (Docker, Kubernetes, Cloud-native), and Data (PostgreSQL, Vector database, Spec files as versioned documents).
 
-### [PRINCIPLE_6_NAME]
+### VI. Spec-First Validation
+No code is considered "done" until it passes spec-compliance verification and schema validation. This ensures consistency between intended and implemented behavior.
 
+## Additional Constraints
 
-[PRINCIPLE__DESCRIPTION]
+### Technology Stack
+The technology stack is fixed and cannot be replaced:
+- Backend: Python, FastAPI, SQLModel, Alembic, PostgreSQL
+- AI Layer: Claude Code (frontend), Claude Router (orchestration), Qwen (execution model), MCP (tooling + environment access)
+- Infrastructure: Docker, Kubernetes, Cloud-native deployment
+- Data: PostgreSQL for transactional data, Vector database (Qdrant or equivalent) for embeddings, Spec files as versioned documents
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### System Architecture
+This is not a normal app—it is a Spec-Driven, Multi-Agent, Cloud-Native AI Software System. All components must align with this architecture.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Spec-Driven Process
+All development follows the spec-driven methodology: specification written → success criteria defined → verification methods established → implementation begins. This ensures all work is aligned with clear requirements.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Multi-Agent Coordination
+Each agent has a single responsibility and enforces one domain. The Claude Router orchestrates agent interactions, ensuring proper coordination and communication between specialized components.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution defines the immutable laws that govern how this system is designed, implemented, evolved, verified, and deployed across all phases of the Hackathon. All agents, code, infrastructure, and specifications MUST comply with this constitution. Amendments require formal documentation, approval process, and migration planning.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-02-06 | **Last Amended**: 2026-02-06

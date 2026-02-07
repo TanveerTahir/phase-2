@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "auth_type": "env_variable"
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp",
+      "auth_type": "env_variable"
+    }
+  }
+}
